@@ -1,0 +1,18 @@
+user aquavision-host
+topic read aquavision/telemetry/+
+topic read aquavision/system/ack
+topic read aquavision/system/fault
+topic write aquavision/system/host
+topic write aquavision/system/heartbeat
+topic write aquavision/command/+
+
+user aquavision-controller
+topic write aquavision/telemetry/+
+topic write aquavision/system/ack
+topic write aquavision/system/fault
+topic read aquavision/system/heartbeat
+topic read aquavision/command/+
+
+user aquavision-camera
+topic write aquavision/camera/status
+

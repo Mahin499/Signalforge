@@ -1,0 +1,11 @@
+## Abstract
+
+Intermittent municipal water supply creates difficulties for households that depend on water distribution authorities. Water supply timings are often irregular, requiring individuals to manually monitor availability and fill additional storage containers. Although conventional float valves automatically regulate overhead water tanks, they do not address the automatic filling of household buckets.
+
+AquaVision proposes an intelligent water collection system integrating Internet of Things (IoT), image processing and embedded control. A pressure sensor detects the availability of municipal water and notifies users through a mobile application. A camera identifies the presence, position and alignment of buckets beneath a single automated tap. An ultrasonic distance sensor continuously measures the water level, while a flow sensor monitors the quantity of water collected.
+
+An ESP32 microcontroller controls a normally closed solenoid valve and a motorised conveyor mechanism. Once a bucket reaches its predetermined water level, the valve closes and the conveyor positions the next available bucket beneath the tap. The system automatically prevents overflow, skips unavailable containers and responds to interruptions in water supply.
+
+A software dashboard provides real-time camera monitoring, sensor visualisation, water consumption analytics, supply history and fault notifications. Signal processing techniques, including median filtering, image segmentation and threshold detection, improve measurement reliability.
+
+The proposed system aims to reduce manual effort, minimise water wastage and improve water collection efficiency in households experiencing intermittent municipal water supply.
